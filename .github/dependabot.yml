@@ -30,6 +30,9 @@ updates:
             update-types: ["version-update:semver-minor", "version-update:semver-patch"]
           - dependency-name: "prettier"
             update-types: ["version-update:semver-minor", "version-update:semver-patch"]
+          # @opentui/solid still peers on solid-js ^1.9.x, so a 2.x bump cannot install.
+          - dependency-name: "solid-js"
+            update-types: ["version-update:semver-major"]
           - dependency-name: "typescript"
             update-types: ["version-update:semver-major"]
           - dependency-name: "vitest"
