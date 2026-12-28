@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-28
+
+### Changed
+
+- Updated `@opencode/plugin` to 2.6.7.
+- Updated `@opentui/core` and `@opentui/solid` to 0.9.19, and `solid-js` to 1.9.21.
+- Capped the `solid-js` peer range below 2.0.0 because `@opentui/solid` 0.9.19 requires `^1.9.12`.
+- Configured Dependabot to ignore major `solid-js` updates and to keep it out of the `@opentui` update group.
+- Updated `softprops/action-gh-release` to 3.1.0 in the release workflow.
+
 ## [0.3.1] - 2026-11-10
 
 ### Changed
